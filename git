@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial commit - symptom checker"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/symptom-checker.git
+git push -u origin main
